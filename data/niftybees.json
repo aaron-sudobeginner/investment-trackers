@@ -1,7 +1,7 @@
 {
   "name": "Nifty BeES",
   "ticker": "NIFTYBEES.NS",
-  "price": 288.06,
+  "price": 289.26,
   "peak": 302.25,
   "peakDate": "2026-07-27T13:30:37.738065+00:00",
   "tiersHit": [
@@ -9,5 +9,5 @@
     10,
     15
   ],
-  "lastChecked": "2026-12-31T18:04:24.117790+00:00"
+  "lastChecked": "2027-01-01T10:52:28.365982+00:00"
 }
